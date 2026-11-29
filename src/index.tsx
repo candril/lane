@@ -12,6 +12,7 @@ import { readSession, type SessionState } from "./session"
 import { adfToMarkdown } from "./adf"
 import { parseOpenArgs } from "./cli"
 import { setupFocusReporting } from "./utils/focus-reporting"
+import { reportProgramStatus } from "./utils/program-status"
 import { uniqueSourceId, type BoardSource } from "./tabs"
 import type { ChildVisibility, Config, SubtaskLayout, SwimlaneConfig } from "./config/types"
 import { EMPTY_BOARD, type Board } from "./types"
@@ -96,6 +97,8 @@ if (openArgs && "error" in openArgs) {
   console.error(openArgs.error)
   process.exit(1)
 }
+
+reportProgramStatus()
 
 interface Startup {
   /** Every configured board as a source, in config order (specs/016, specs/044). */
