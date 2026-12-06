@@ -6,6 +6,12 @@ All notable changes to lane are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.5.1] — 2026-12-06
+
+### Added
+
+- lane reports its status to Rex, so Rex shows lane's task icon on the tab.
+
 ## [0.5.0] — 2026-11-11
 
 ### Added
@@ -186,7 +192,9 @@ First public release.
 - Command palette (`^P`) with every action, and a shortcut dialog (`?`).
 - `lane --mock` opens an offline demo board.
 
-[Unreleased]: https://github.com/candril/lane/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/candril/lane/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/candril/lane/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/candril/lane/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/candril/lane/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/candril/lane/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/candril/lane/compare/v0.2.0...v0.3.0
